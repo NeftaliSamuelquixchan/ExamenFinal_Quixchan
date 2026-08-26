@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contactos Dinámica</title>
+
+    <!-- Enlace a la hoja de estilos -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Enlace al archivo de lógica  -->
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Contactos...</h1>
+        <p>Evaluación Final</p>
+    </header>
+
+    <main>
+        <!-- Sección 1: Formulario de Ingreso -->
+        <section class="seccion-formulario">
+            <h2>Nuevo Registro</h2>
+
+            <form id="formularioContacto">
+                <div class="grupo-input">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" placeholder="Ej. Yanfrid Ramos">
+                </div>
+
+                <div class="grupo-input">
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" placeholder="usuario@correo.com">
+                </div>
+
+                <div class="grupo-input">
+                    <label for="edad">Edad:</label>
+                    <input type="number" id="edad" placeholder="Ej. 17">
+                </div>
+
+                <div class="grupo-input">
+                    <label for="numero">Numero:</label>
+                    <input type="number" id="numero" placeholder="Ej. 1723-1245">
+                </div>
+
+                <div class="grupo-input">
+                    <label for="categoria">Categoría:</label>
+                    <select id="categoria">
+                        <option value="" disabled selected>Seleccione una opción</option>
+                        <option value="Compañero">Compañero de Clase</option>
+                        <option value="Amigo">Amigo</option>
+                        <option value="Familia">Familia</option>
+                        <option value="Trabajo">Trabajo / Proyecto</option>
+                    </select>
+                </div>
+
+                
+                <button type="submit">Agregar Contacto</button>
+            </form>
+        </section>
+
+        <!-- Sección 2: Visualización de Datos -->
+        <section class="seccion-lista">
+            <h2>Mis Contactos</h2>
+
+            <!-- Contenedor vacío donde JavaScript inyectará las tarjetas -->
+            <div id="listaContactos">
+                <!-- Aquí aparecerán los contactos agregados dinámicamente -->
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
